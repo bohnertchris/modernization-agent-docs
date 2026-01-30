@@ -1,0 +1,39 @@
+{
+  "variantName": "columns-images",
+  "baseBlock": "columns",
+  "version": "1.0.0",
+  "created": "2026-01-30T14:06:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://wknd-trendsetters.site",
+    "originPage": "Fashion blog homepage",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "hero-images",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "2 images side-by-side",
+    "buttonCount": 0,
+    "imageCount": 2
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "Hero sections with multiple images",
+      "Image galleries in two columns",
+      "Side-by-side photo displays"
+    ],
+    "notSuitableFor": [
+      "Text-heavy content",
+      "Content with CTAs",
+      "Mixed text and image layouts"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-01-30T14:06:00.000Z"
+  }
+}

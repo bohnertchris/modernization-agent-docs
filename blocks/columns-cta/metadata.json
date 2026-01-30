@@ -1,0 +1,40 @@
+{
+  "variantName": "columns-cta",
+  "baseBlock": "columns",
+  "version": "1.0.0",
+  "created": "2026-01-30T14:06:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://wknd-trendsetters.site",
+    "originPage": "Fashion blog homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "purpose": "content-cta",
+    "imagePattern": "noimg"
+  },
+  "contentPattern": {
+    "structure": "text content + CTA buttons",
+    "buttonCount": 2,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "Section headers with action buttons",
+      "Newsletter signup sections",
+      "Content intro with CTAs",
+      "Two-column text with buttons"
+    ],
+    "notSuitableFor": [
+      "Image-heavy layouts",
+      "Complex multi-row content",
+      "Card-style grids"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-01-30T14:06:00.000Z"
+  }
+}
