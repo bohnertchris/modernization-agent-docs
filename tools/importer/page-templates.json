@@ -1,0 +1,53 @@
+{
+  "templates": [
+    {
+      "name": "WKND Trendsetters Homepage",
+      "urls": ["https://wknd-trendsetters.site"],
+      "description": "Fashion blog homepage with hero, features grid, article cards, tabbed gallery, FAQ accordion, and newsletter CTA",
+      "blocks": [
+        {
+          "name": "columns-images",
+          "instances": [
+            "header.section.secondary-section .flex-layout.desktop-2-column picture"
+          ],
+          "section": "secondary"
+        },
+        {
+          "name": "cards-features",
+          "instances": [
+            ".flex-horizontal.flex-gap-xxs .flex-horizontal-child"
+          ]
+        },
+        {
+          "name": "columns-cta",
+          "instances": [
+            ".grid-layout.desktop-4-column .grid-cell:has(.eyebrow-text)",
+            "section.section:last-of-type .grid-layout.desktop-4-column"
+          ],
+          "section": "secondary"
+        },
+        {
+          "name": "cards-articles",
+          "instances": [
+            ".utility-link-content-block"
+          ],
+          "section": "secondary"
+        },
+        {
+          "name": "tabs-gallery",
+          "instances": [
+            ".w-tabs"
+          ],
+          "section": "inverse"
+        },
+        {
+          "name": "accordion-faq",
+          "instances": [
+            ".accordion.transparent-accordion"
+          ],
+          "section": "secondary"
+        }
+      ]
+    }
+  ]
+}
